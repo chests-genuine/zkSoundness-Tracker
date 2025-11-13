@@ -30,3 +30,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+import random
+time.sleep(random.uniform(1, 3))
