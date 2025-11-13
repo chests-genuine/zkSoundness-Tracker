@@ -30,3 +30,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+from datetime import datetime
+print(f"🕒 Check time: {datetime.utcnow()} UTC")
