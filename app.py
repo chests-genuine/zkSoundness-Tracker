@@ -30,3 +30,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(f"⛓️ Current block: {w3.eth.block_number}")
