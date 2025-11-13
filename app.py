@@ -30,3 +30,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+balance = w3.eth.get_balance(CONTRACT_ADDRESS)
+print(f"💰 Contract Balance: {w3.from_wei(balance, 'ether')} ETH")
