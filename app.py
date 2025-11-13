@@ -30,3 +30,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+start_time = time.time()
+# ... код ...
+print(f"⏱️ Execution time: {time.time() - start_time:.2f} sec")
