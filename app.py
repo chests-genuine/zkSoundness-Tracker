@@ -30,3 +30,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(f"Bytecode size: {len(w3.eth.get_code(CONTRACT_ADDRESS))} bytes")
