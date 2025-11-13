@@ -30,3 +30,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+if "your_api_key" in RPC_URL:
+    print("⚠️ Warning: Replace your_api_key with a valid Infura key")
