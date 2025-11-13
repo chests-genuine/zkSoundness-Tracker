@@ -30,3 +30,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+if len(sys.argv) > 1:
+    global CONTRACT_ADDRESS
+    CONTRACT_ADDRESS = sys.argv[1]
