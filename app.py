@@ -30,3 +30,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(f"Using web3.py version: {Web3.__version__}")
